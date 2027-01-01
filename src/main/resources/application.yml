@@ -15,8 +15,8 @@ spring:
         streamable-http:
           connections:
             fellows:
-              url: #your-url
-              endpoint: #your-endpoint
+              url: https://xxxx
+              endpoint: /xxxx
 
 logging:
   level:
