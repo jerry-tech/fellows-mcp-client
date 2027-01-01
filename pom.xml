@@ -14,10 +14,10 @@
     <artifactId>fellows-mcp-client</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>fellows-mcp-client</name>
-    <description>Simple Spring Boot app that connects to an MCP server</description>
+    <description>Spring Boot MCP client that connects to the Fellows MCP server over streamable HTTP and exposes its tools via REST</description>
 
     <properties>
-        <java.version>17</java.version>
+        <java.version>21</java.version>
         <spring-ai.version>1.1.0</spring-ai.version>
     </properties>
 

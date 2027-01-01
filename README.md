@@ -1,6 +1,6 @@
 # Fellows MCP Client
 
-Minimal Spring Boot (Java 17+) app that connects to an MCP server using Spring AI's MCP client starter.
+Minimal Spring Boot (Java 21+) app that connects to an MCP server using Spring AI's MCP client starter.
 It connects to the Fellows MCP server over streamable HTTP and exposes its tools via REST.
 
 ## Run
