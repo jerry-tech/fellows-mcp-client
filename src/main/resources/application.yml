@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: fellows-mcp-client
+  main:
+    banner-mode: off
+  ai:
+    mcp:
+      client:
+        enabled: true
+        name: demo-mcp-client
+        version: 1.0.0
+        request-timeout: 30s
+        type: SYNC
+        # Remote MCP server reached over streamable HTTP (url + endpoint)
+        streamable-http:
+          connections:
+            fellows:
+              url: #your-url
+              endpoint: #your-endpoint
+
+logging:
+  level:
+    io.modelcontextprotocol: INFO

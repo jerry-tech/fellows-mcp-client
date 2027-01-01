@@ -1,0 +1,38 @@
+{
+  "info": {
+    "name": "Fellows MCP Client",
+    "description": "Calls the local Spring Boot app, which forwards requests to the Fellows MCP server.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:8080" },
+    { "key": "unlockCode", "value": "your-unlock-code-here" }
+  ],
+  "item": [
+    {
+      "name": "List tools",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "{{baseUrl}}/tools", "host": ["{{baseUrl}}"], "path": ["tools"] }
+      }
+    },
+    {
+      "name": "Unlock application",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"unlock_code\": \"{{unlockCode}}\"\n}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": {
+          "raw": "{{baseUrl}}/tools/unlock_application",
+          "host": ["{{baseUrl}}"],
+          "path": ["tools", "unlock_application"]
+        }
+      }
+    }
+  ]
+}
